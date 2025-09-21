@@ -80,11 +80,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/joaovictorsimonassi/RiderProjects/GigHelper/GigHelper.Domain/GigHelper.Domain.csproj",
+      "projectUniqueName": "/Users/joaovictorsimonassi/GigHelperApi/GigHelper.Domain/GigHelper.Domain.csproj",
       "projectName": "GigHelper.Domain",
-      "projectPath": "/Users/joaovictorsimonassi/RiderProjects/GigHelper/GigHelper.Domain/GigHelper.Domain.csproj",
+      "projectPath": "/Users/joaovictorsimonassi/GigHelperApi/GigHelper.Domain/GigHelper.Domain.csproj",
       "packagesPath": "/Users/joaovictorsimonassi/.nuget/packages/",
-      "outputPath": "/Users/joaovictorsimonassi/RiderProjects/GigHelper/GigHelper.Domain/obj/",
+      "outputPath": "/Users/joaovictorsimonassi/GigHelperApi/GigHelper.Domain/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/joaovictorsimonassi/.nuget/NuGet/NuGet.Config"

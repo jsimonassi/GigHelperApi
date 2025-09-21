@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "b+D1nEz2eQ8=",
+  "dgSpecHash": "1g8jTeNVyDM=",
   "success": true,
-  "projectFilePath": "/Users/joaovictorsimonassi/RiderProjects/GigHelper/GigHelper.Infrastructure/GigHelper.Infrastructure.csproj",
+  "projectFilePath": "/Users/joaovictorsimonassi/GigHelperApi/GigHelper.Infrastructure/GigHelper.Infrastructure.csproj",
   "expectedPackageFiles": [
     "/Users/joaovictorsimonassi/.nuget/packages/microsoft.aspnetcore.openapi/9.0.9/microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
     "/Users/joaovictorsimonassi/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"

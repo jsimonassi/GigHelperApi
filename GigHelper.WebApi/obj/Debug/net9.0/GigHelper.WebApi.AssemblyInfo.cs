@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GigHelper.WebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9e8ece8a0b50d38a881345efad9b37735d2d00c4")]
 [assembly: System.Reflection.AssemblyProductAttribute("GigHelper.WebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GigHelper.WebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,5 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 using GigHelper.Requests.Timbre;
+using GigHelper.Responses.Timbre;
 using Microsoft.AspNetCore.Mvc;
 
 namespace GigHelper.Endpoints.Timbres;
@@ -8,14 +9,12 @@ public static class CreateTimbreEndpoint
 {
         public static void MapCreateTimbre(this IEndpointRouteBuilder endpoints)
     {
-        endpoints.MapPost("/api/timbre", HandleAsync)
+        endpoints.MapPost("timbre", HandleAsync)
             .WithName("CreateTimbre")
             .WithSummary("Create a new timbre")
             .WithDescription("Create a new timbre to use with songs")
             .WithTags("Timbre")
-            // .Produces<UserResponse>(StatusCodes.Status201Created)
-            // .ProducesValidationProblem(StatusCodes.Status400BadRequest)
-            // .Produces(StatusCodes.Status409Conflict, description: "User with email already exists")
+            .Produces<CreateTimbreResponse>(StatusCodes.Status201Created)
             // .RequireAuthorization()
             .WithOpenApi();
     }

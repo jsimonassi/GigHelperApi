@@ -115,11 +115,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/joaovictorsimonassi/RiderProjects/GigHelper/GigHelper.WebApi/GigHelper.WebApi.csproj",
+      "projectUniqueName": "/Users/joaovictorsimonassi/GigHelperApi/GigHelper.WebApi/GigHelper.WebApi.csproj",
       "projectName": "GigHelper.WebApi",
-      "projectPath": "/Users/joaovictorsimonassi/RiderProjects/GigHelper/GigHelper.WebApi/GigHelper.WebApi.csproj",
+      "projectPath": "/Users/joaovictorsimonassi/GigHelperApi/GigHelper.WebApi/GigHelper.WebApi.csproj",
       "packagesPath": "/Users/joaovictorsimonassi/.nuget/packages/",
-      "outputPath": "/Users/joaovictorsimonassi/RiderProjects/GigHelper/GigHelper.WebApi/obj/",
+      "outputPath": "/Users/joaovictorsimonassi/GigHelperApi/GigHelper.WebApi/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/joaovictorsimonassi/.nuget/NuGet/NuGet.Config"

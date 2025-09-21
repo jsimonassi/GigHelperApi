@@ -1,6 +1,0 @@
-@GigHelper.Infrastructure_HostAddress = http://localhost:5123
-
-GET {{GigHelper.Infrastructure_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###

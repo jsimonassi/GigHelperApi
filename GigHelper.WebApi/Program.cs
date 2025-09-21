@@ -18,6 +18,8 @@ if (app.Environment.IsDevelopment())
         options.DocumentTitle = "Weather Forecast API";
     });
 }
-app.MapTimbreEndpoints();
+var v1 = app.MapGroup("api/v1");
+v1.MapTimbreEndpoints();
+
 app.UseHttpsRedirection();
 app.Run();
