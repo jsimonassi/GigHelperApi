@@ -1,0 +1,6 @@
+@GigHelper_HostAddress = http://localhost:5163
+
+GET {{GigHelper_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

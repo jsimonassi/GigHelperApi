@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "s85cCSTD+Q0=",
+  "success": true,
+  "projectFilePath": "/Users/joaovictorsimonassi/RiderProjects/GigHelper/GigHelper.WebApi/GigHelper.WebApi.csproj",
+  "expectedPackageFiles": [
+    "/Users/joaovictorsimonassi/.nuget/packages/microsoft.aspnetcore.openapi/9.0.9/microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "/Users/joaovictorsimonassi/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512",
+    "/Users/joaovictorsimonassi/.nuget/packages/swashbuckle.aspnetcore.swaggerui/9.0.4/swashbuckle.aspnetcore.swaggerui.9.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
